@@ -116,7 +116,7 @@ Technologies across my projects, labs, and resume.
 <p><strong>Python</strong></p>
 <p><a href="https://github.com/Harshil1072006/ai-tool-permission-review">Explore project →</a></p>
 </td>
-<td width="42%" valign="middle"><a href="https://github.com/Harshil1072006/ai-tool-permission-review"><img src="assets/ai-tool-permission-review.png" width="340" alt="Recorded terminal output from the extended permission review example"></a></td>
+<td width="42%" valign="middle"><a href="https://github.com/Harshil1072006/ai-tool-permission-review"><img src="assets/ai-permission-cover.png" width="340" alt="Concept illustration of tool permissions and approval boundaries"></a></td>
 </tr>
 <tr>
 <td width="58%" valign="middle">
@@ -125,7 +125,7 @@ Technologies across my projects, labs, and resume.
 <p><strong>Python</strong></p>
 <p><a href="https://github.com/Harshil1072006/incident-evidence-chain">Explore project →</a></p>
 </td>
-<td width="42%" valign="middle"><a href="https://github.com/Harshil1072006/incident-evidence-chain"><img src="assets/incident-evidence-chain.png" width="340" alt="Recorded terminal output from the extended incident evidence example"></a></td>
+<td width="42%" valign="middle"><a href="https://github.com/Harshil1072006/incident-evidence-chain"><img src="assets/evidence-chain-cover.png" width="340" alt="Concept illustration of linked incident evidence and provenance"></a></td>
 </tr>
 </table>
 
@@ -141,8 +141,8 @@ My repositories include hands-on labs, AI-assisted portfolio demos, and applicat
 
 - **Security experiments** — [Cyber Projects](https://github.com/Harshil1072006/Cyber-Projects)
 - **Linux and scripting** — [Linux Stuff](https://github.com/Harshil1072006/Linux-Stuff)
-- **Algorithms and practice** — [Code of DSA](https://github.com/Harshil1072006/CODE-OF-DSA)
-- **Infrastructure learning** — [DevOps Projects](https://github.com/Harshil1072006/DevOps-Projects)
+- **Detection evaluation** — [Detection Quality Bench](https://github.com/Harshil1072006/detection-quality-bench) · Scores labeled fixtures with per-rule and overall confusion metrics.
+- **Incident analysis** — [Incident Timeline Weaver](https://github.com/Harshil1072006/incident-timeline-weaver) · Normalizes timestamps and merges evidence while preserving source identity.
 
 ## Explore the work
 
