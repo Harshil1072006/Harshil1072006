@@ -107,7 +107,7 @@ Technologies across my projects, labs, and resume.
 <p><strong>C · Go · Python · eBPF</strong></p>
 <p><a href="https://github.com/Harshil1072006/syscallwarden">Explore project →</a></p>
 </td>
-<td width="42%" valign="middle"><a href="https://github.com/Harshil1072006/syscallwarden"><img src="assets/syscallwarden.png" width="340" alt="Concept illustration of Linux process activity and runtime detection"></a></td>
+<td width="42%" valign="middle"><a href="https://github.com/Harshil1072006/syscallwarden"><img src="assets/syscall-collage.png" width="340" alt="Concept illustration of Linux process activity and runtime detection"></a></td>
 </tr>
 <tr>
 <td width="58%" valign="middle">
@@ -116,7 +116,7 @@ Technologies across my projects, labs, and resume.
 <p><strong>Python</strong></p>
 <p><a href="https://github.com/Harshil1072006/ai-tool-permission-review">Explore project →</a></p>
 </td>
-<td width="42%" valign="middle"><a href="https://github.com/Harshil1072006/ai-tool-permission-review"><img src="assets/ai-permission-cover.png" width="340" alt="Concept illustration of tool permissions and approval boundaries"></a></td>
+<td width="42%" valign="middle"><a href="https://github.com/Harshil1072006/ai-tool-permission-review"><img src="assets/permission-collage.png" width="340" alt="Concept illustration of tool permissions and approval boundaries"></a></td>
 </tr>
 <tr>
 <td width="58%" valign="middle">
@@ -125,7 +125,7 @@ Technologies across my projects, labs, and resume.
 <p><strong>Python</strong></p>
 <p><a href="https://github.com/Harshil1072006/incident-evidence-chain">Explore project →</a></p>
 </td>
-<td width="42%" valign="middle"><a href="https://github.com/Harshil1072006/incident-evidence-chain"><img src="assets/evidence-chain-cover.png" width="340" alt="Concept illustration of linked incident evidence and provenance"></a></td>
+<td width="42%" valign="middle"><a href="https://github.com/Harshil1072006/incident-evidence-chain"><img src="assets/evidence-collage.png" width="340" alt="Concept illustration of linked incident evidence and provenance"></a></td>
 </tr>
 </table>
 
