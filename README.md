@@ -82,6 +82,26 @@ Technologies across my projects, labs, and resume.
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
+<p align="center">
+  <a href="https://github.com/Harshil1072006/Harshil1072006/blob/main/assets/security-portfolio.png"><img src="assets/security-portfolio.png" alt="Harshil Panchal’s security focus, selected projects, certifications and learning resources. Full text is available below." width="100%"></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/Harshil1072006/swap-hack">Swap Hack</a> ·
+<a href="https://github.com/Harshil1072006/syscallwarden">SyscallWarden</a> ·
+<a href="https://github.com/Harshil1072006/ai-tool-permission-review">AI Tool Permission Review</a> ·
+<a href="https://github.com/Harshil1072006/incident-evidence-chain">Incident Evidence Chain</a>
+</p>
+<p align="center">
+<a href="https://github.com/Harshil1072006/Cyber-Projects">Cyber Projects</a> ·
+<a href="https://github.com/Harshil1072006/Linux-Stuff">Linux Stuff</a> ·
+<a href="https://github.com/Harshil1072006/CODE-OF-DSA">Code of DSA</a> ·
+<a href="https://github.com/Harshil1072006/DevOps-Projects">DevOps Projects</a>
+</p>
+
+<details>
+<summary>Read the portfolio overview as text</summary>
+
 **Security focus** · Application security · Secure code review · Penetration testing labs · Threat detection · DevSecOps
 
 **Methods and standards** · OWASP Top 10 · MITRE ATT&CK · CWE · CVSS · STRIDE · SAST · SCA · SBOM
@@ -115,3 +135,5 @@ My repositories include hands-on labs, AI-assisted portfolio demos, and applicat
 ## Explore the work
 
 Start with a project's README for its purpose, setup instructions, examples, and limitations. Issues and pull requests provide the discussion around changes.
+
+</details>
