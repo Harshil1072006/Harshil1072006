@@ -1,12 +1,36 @@
 <div align="center">
 
-# Harshil Panchal
+# Hi 👋, I’m Harshil Panchal
 
 ### Security engineering · Linux · Web applications
 
 Building practical projects across defensive security, developer tooling, and event platforms.
 
 [Explore my repositories](https://github.com/Harshil1072006?tab=repositories) · [Swap Hack](https://github.com/Harshil1072006/swap-hack) · [SyscallWarden](https://github.com/Harshil1072006/syscallwarden)
+
+</div>
+
+---
+
+## What I’m building
+
+- 🛡️ Defensive-security labs with inspectable evidence and reproducible examples.
+- 🐧 Linux tooling, scripting exercises, and a runtime detection lab.
+- 🛠️ Web applications, including a hackathon platform built with Cloudflare Workers and D1.
+- 📚 Practical experiments in algorithms, DevOps, and security automation.
+
+<div align="center">
+
+### Languages and tools in my projects
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 </div>
 
