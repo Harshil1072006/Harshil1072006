@@ -12,6 +12,20 @@ Building practical projects across defensive security, developer tooling, and ev
 
 ---
 
+<div align="center">
+
+### Connect with me
+
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/harshil_panchal_107/)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Harshil_107)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio.arfreckjosef229.workers.dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshil-panchal-/)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/arfreck)
+
+</div>
+
+---
+
 ## What I’m building
 
 - 🛡️ Defensive-security labs with inspectable evidence and reproducible examples.
