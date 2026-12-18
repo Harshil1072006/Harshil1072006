@@ -16,6 +16,8 @@ Building practical projects across defensive security, developer tooling, and ev
 
 ### Connect with me
 
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshilpanchal107@gmail.com)
+
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/harshil_panchal_107/)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Harshil_107)
 [![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio.arfreckjosef229.workers.dev/)
@@ -58,6 +60,12 @@ Building practical projects across defensive security, developer tooling, and ev
 | [SyscallWarden](https://github.com/Harshil1072006/syscallwarden) | Linux runtime detection lab connecting process activity to inspectable incident evidence | C, Go, Python, eBPF |
 | [AI Tool Permission Review](https://github.com/Harshil1072006/ai-tool-permission-review) | Review fictional tool permissions, scope boundaries, approvals, and grant chains | Python |
 | [Incident Evidence Chain](https://github.com/Harshil1072006/incident-evidence-chain) | Explore a defensive-security evidence workflow through runnable examples | Python |
+
+## Certifications and participation
+
+- **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate** — earned August 28, 2025 · valid through August 28, 2027.
+- **Code Unnati Foundation Course** — Edunet Foundation / SAP, 2024–2025. Training in Python programming, data analysis, artificial intelligence, and SAP Conversational AI Chatbot.
+- **Internal Smart India Hackathon 2025** — participation, A. D. Patel Institute of Technology · September 20, 2025.
 
 ## Learning in public
 
