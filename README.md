@@ -93,7 +93,7 @@ Technologies across my projects, labs, and resume.
 <table>
 <tr>
 <td width="58%" valign="middle">
-<h3><a href="https://github.com/Harshil1072006/swap-hack">Swap Hack</a></h3>
+<h3><a href="https://swap-hack.arfreckjosef229.workers.dev/">Swap Hack</a></h3>
 <p>Hackathon platform with anonymous brief matching, participant and judge workspaces, results, and certificate verification</p>
 <p><strong>JavaScript · Cloudflare Workers · D1</strong></p>
 <p><a href="https://github.com/Harshil1072006/swap-hack">Explore project →</a></p>
