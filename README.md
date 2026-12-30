@@ -1,39 +1,68 @@
-<div align="center">
-
-# Hi 👋, I’m Harshil Panchal
+# Harshil Panchal
 
 ### Application Security · Defensive Security · DevSecOps
 
-Building practical projects across defensive security, developer tooling, and event platforms.
+I build security labs, developer tools, and web applications with documented examples and evidence you can inspect.
 
-[Explore my repositories](https://github.com/Harshil1072006?tab=repositories) · [Swap Hack](https://github.com/Harshil1072006/swap-hack) · [SyscallWarden](https://github.com/Harshil1072006/syscallwarden)
-
-</div>
+[Visit my portfolio ↗](https://portfolio.arfreckjosef229.workers.dev/) · [Email me](mailto:harshilpanchal107@gmail.com) · [LinkedIn](https://www.linkedin.com/in/harshil-panchal-/)
 
 ---
 
-<div align="center">
+## Selected projects
 
-### Connect with me
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Harshil1072006/swap-hack"><img src="assets/swap-brand.webp" width="420" alt="Swap Hack artwork showing an exchange of problem and solution cards"></a>
+<h3><a href="https://swap-hack.arfreckjosef229.workers.dev/">Swap Hack</a></h3>
+<p><a href="https://swap-hack.arfreckjosef229.workers.dev/">Visit website ↗</a></p>
+<p>Hackathon platform with anonymous brief matching, participant and judge workspaces, results, and certificate verification</p>
+<p><strong>JavaScript · Cloudflare Workers · D1</strong></p>
+<p><a href="https://github.com/Harshil1072006/swap-hack">View source →</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Harshil1072006/syscallwarden"><img src="assets/syscall-collage.png" width="420" alt="Concept illustration of Linux process activity and runtime detection"></a>
+<h3><a href="https://github.com/Harshil1072006/syscallwarden">SyscallWarden</a></h3>
+<p>Linux runtime detection lab connecting process activity to inspectable incident evidence</p>
+<p><strong>C · Go · Python · eBPF</strong></p>
+<p><a href="https://github.com/Harshil1072006/syscallwarden">View repository ↗</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Harshil1072006/ai-tool-permission-review"><img src="assets/permission-collage.png" width="420" alt="Concept illustration of tool permissions and approval boundaries"></a>
+<h3><a href="https://github.com/Harshil1072006/ai-tool-permission-review">AI Tool Permission Review</a></h3>
+<p>Review fictional tool permissions, scope boundaries, approvals, and grant chains</p>
+<p><strong>Python</strong></p>
+<p><a href="https://github.com/Harshil1072006/ai-tool-permission-review">View repository ↗</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Harshil1072006/incident-evidence-chain"><img src="assets/evidence-collage.png" width="420" alt="Concept illustration of linked incident evidence and provenance"></a>
+<h3><a href="https://github.com/Harshil1072006/incident-evidence-chain">Incident Evidence Chain</a></h3>
+<p>Explore a defensive-security evidence workflow through runnable examples</p>
+<p><strong>Python</strong></p>
+<p><a href="https://github.com/Harshil1072006/incident-evidence-chain">View repository ↗</a></p>
+</td>
+</tr>
+</table>
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshilpanchal107@gmail.com)
+## Certifications and participation
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/harshil_panchal_107/)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Harshil_107)
-[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio.arfreckjosef229.workers.dev/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshil-panchal-/)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/arfreck)
+- **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate** — earned August 28, 2025 · valid through August 28, 2027.
+- **Code Unnati Foundation Course** — Edunet Foundation / SAP, 2024–2025. Training in Python programming, data analysis, artificial intelligence, and SAP Conversational AI Chatbot.
+- **Internal Smart India Hackathon 2025** — participation, A. D. Patel Institute of Technology · September 20, 2025.
 
-</div>
+## More projects
+
+My repositories include hands-on labs, AI-assisted portfolio demos, and application projects. Security demos use synthetic scenarios, with their scope and verification details documented in each repository. SyscallWarden documents its live-kernel acceptance requirements separately from its exercised lab path.
+
+- **Security experiments** — [Cyber Projects](https://github.com/Harshil1072006/Cyber-Projects)
+- **Linux and scripting** — [Linux Stuff](https://github.com/Harshil1072006/Linux-Stuff)
+- **Detection evaluation** — [Detection Quality Bench](https://github.com/Harshil1072006/detection-quality-bench) · Scores labeled fixtures with per-rule and overall confusion metrics.
+- **Incident analysis** — [Incident Timeline Weaver](https://github.com/Harshil1072006/incident-timeline-weaver) · Normalizes timestamps and merges evidence while preserving source identity.
+
 
 ---
-
-## What I’m building
-
-- 🛡️ Defensive-security labs with inspectable evidence and reproducible examples.
-- 🐧 Linux tooling, scripting exercises, and a runtime detection lab.
-- 🛠️ Web applications, including a hackathon platform built with Cloudflare Workers and D1.
-- 📚 Practical experiments in algorithms, DevOps, and security automation.
 
 ## Languages and security toolkit
 
@@ -86,64 +115,23 @@ Technologies across my projects, labs, and resume.
 
 **Methods and standards** · OWASP Top 10 · MITRE ATT&CK · CWE · CVSS · STRIDE · SAST · SCA · SBOM
 
----
+## What I’m building
 
-## Selected projects
+- 🛡️ Defensive-security labs with inspectable evidence and reproducible examples.
+- 🐧 Linux tooling, scripting exercises, and a runtime detection lab.
+- 🛠️ Web applications, including a hackathon platform built with Cloudflare Workers and D1.
+- 📚 Practical experiments in algorithms, DevOps, and security automation.
 
-<table>
-<tr>
-<td width="58%" valign="middle">
-<h3><a href="https://swap-hack.arfreckjosef229.workers.dev/">Swap Hack</a></h3>
-<p>Hackathon platform with anonymous brief matching, participant and judge workspaces, results, and certificate verification</p>
-<p><strong>JavaScript · Cloudflare Workers · D1</strong></p>
-<p><a href="https://github.com/Harshil1072006/swap-hack">Explore project →</a></p>
-</td>
-<td width="42%" valign="middle"><a href="https://github.com/Harshil1072006/swap-hack"><img src="assets/swap-brand.webp" width="340" alt="Swap Hack artwork showing an exchange of problem and solution cards"></a></td>
-</tr>
-<tr>
-<td width="58%" valign="middle">
-<h3><a href="https://github.com/Harshil1072006/syscallwarden">SyscallWarden</a></h3>
-<p>Linux runtime detection lab connecting process activity to inspectable incident evidence</p>
-<p><strong>C · Go · Python · eBPF</strong></p>
-<p><a href="https://github.com/Harshil1072006/syscallwarden">Explore project →</a></p>
-</td>
-<td width="42%" valign="middle"><a href="https://github.com/Harshil1072006/syscallwarden"><img src="assets/syscall-collage.png" width="340" alt="Concept illustration of Linux process activity and runtime detection"></a></td>
-</tr>
-<tr>
-<td width="58%" valign="middle">
-<h3><a href="https://github.com/Harshil1072006/ai-tool-permission-review">AI Tool Permission Review</a></h3>
-<p>Review fictional tool permissions, scope boundaries, approvals, and grant chains</p>
-<p><strong>Python</strong></p>
-<p><a href="https://github.com/Harshil1072006/ai-tool-permission-review">Explore project →</a></p>
-</td>
-<td width="42%" valign="middle"><a href="https://github.com/Harshil1072006/ai-tool-permission-review"><img src="assets/permission-collage.png" width="340" alt="Concept illustration of tool permissions and approval boundaries"></a></td>
-</tr>
-<tr>
-<td width="58%" valign="middle">
-<h3><a href="https://github.com/Harshil1072006/incident-evidence-chain">Incident Evidence Chain</a></h3>
-<p>Explore a defensive-security evidence workflow through runnable examples</p>
-<p><strong>Python</strong></p>
-<p><a href="https://github.com/Harshil1072006/incident-evidence-chain">Explore project →</a></p>
-</td>
-<td width="42%" valign="middle"><a href="https://github.com/Harshil1072006/incident-evidence-chain"><img src="assets/evidence-collage.png" width="340" alt="Concept illustration of linked incident evidence and provenance"></a></td>
-</tr>
-</table>
+<div align="center">
 
-## Certifications and participation
+### Connect with me
 
-- **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate** — earned August 28, 2025 · valid through August 28, 2027.
-- **Code Unnati Foundation Course** — Edunet Foundation / SAP, 2024–2025. Training in Python programming, data analysis, artificial intelligence, and SAP Conversational AI Chatbot.
-- **Internal Smart India Hackathon 2025** — participation, A. D. Patel Institute of Technology · September 20, 2025.
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshilpanchal107@gmail.com)
 
-## Learning in public
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/harshil_panchal_107/)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Harshil_107)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio.arfreckjosef229.workers.dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshil-panchal-/)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/arfreck)
 
-My repositories include hands-on labs, AI-assisted portfolio demos, and application projects. Security demos use synthetic scenarios, with their scope and verification details documented in each repository. SyscallWarden documents its live-kernel acceptance requirements separately from its exercised lab path.
-
-- **Security experiments** — [Cyber Projects](https://github.com/Harshil1072006/Cyber-Projects)
-- **Linux and scripting** — [Linux Stuff](https://github.com/Harshil1072006/Linux-Stuff)
-- **Detection evaluation** — [Detection Quality Bench](https://github.com/Harshil1072006/detection-quality-bench) · Scores labeled fixtures with per-rule and overall confusion metrics.
-- **Incident analysis** — [Incident Timeline Weaver](https://github.com/Harshil1072006/incident-timeline-weaver) · Normalizes timestamps and merges evidence while preserving source identity.
-
-## Explore the work
-
-Start with a project's README for its purpose, setup instructions, examples, and limitations. Issues and pull requests provide the discussion around changes.
+</div>
