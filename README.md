@@ -1,4 +1,4 @@
-# Harshil Panchal
+![Harshil Panchal — security project portfolio](assets/portfolio-hero.svg)
 
 ### Application Security · Defensive Security · DevSecOps
 
@@ -13,15 +13,15 @@ I build security labs, developer tools, and web applications with documented exa
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Harshil1072006/swap-hack"><img src="assets/swap-brand.webp" width="420" alt="Swap Hack artwork showing an exchange of problem and solution cards"></a>
+<a href="https://swap-hack.arfreckjosef229.workers.dev/"><img src="assets/swap-hack-animated.svg" width="420" alt="Swap Hack artwork showing an exchange of problem and solution cards"></a>
 <h3><a href="https://swap-hack.arfreckjosef229.workers.dev/">Swap Hack</a></h3>
 <p><a href="https://swap-hack.arfreckjosef229.workers.dev/">Visit website ↗</a></p>
 <p>Hackathon platform with anonymous brief matching, participant and judge workspaces, results, and certificate verification</p>
 <p><strong>JavaScript · Cloudflare Workers · D1</strong></p>
-<p><a href="https://github.com/Harshil1072006/swap-hack">View source →</a></p>
+<p><a href="https://swap-hack.arfreckjosef229.workers.dev/">Visit website ↗</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Harshil1072006/syscallwarden"><img src="assets/syscall-collage.png" width="420" alt="Concept illustration of Linux process activity and runtime detection"></a>
+<a href="https://github.com/Harshil1072006/syscallwarden"><img src="assets/syscallwarden-animated.svg" width="420" alt="Concept illustration of Linux process activity and runtime detection"></a>
 <h3><a href="https://github.com/Harshil1072006/syscallwarden">SyscallWarden</a></h3>
 <p>Linux runtime detection lab connecting process activity to inspectable incident evidence</p>
 <p><strong>C · Go · Python · eBPF</strong></p>
@@ -30,14 +30,14 @@ I build security labs, developer tools, and web applications with documented exa
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Harshil1072006/ai-tool-permission-review"><img src="assets/permission-collage.png" width="420" alt="Concept illustration of tool permissions and approval boundaries"></a>
+<a href="https://github.com/Harshil1072006/ai-tool-permission-review"><img src="assets/ai-tool-permission-review-animated.svg" width="420" alt="Concept illustration of tool permissions and approval boundaries"></a>
 <h3><a href="https://github.com/Harshil1072006/ai-tool-permission-review">AI Tool Permission Review</a></h3>
 <p>Review fictional tool permissions, scope boundaries, approvals, and grant chains</p>
 <p><strong>Python</strong></p>
 <p><a href="https://github.com/Harshil1072006/ai-tool-permission-review">View repository ↗</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Harshil1072006/incident-evidence-chain"><img src="assets/evidence-collage.png" width="420" alt="Concept illustration of linked incident evidence and provenance"></a>
+<a href="https://github.com/Harshil1072006/incident-evidence-chain"><img src="assets/incident-evidence-chain-animated.svg" width="420" alt="Concept illustration of linked incident evidence and provenance"></a>
 <h3><a href="https://github.com/Harshil1072006/incident-evidence-chain">Incident Evidence Chain</a></h3>
 <p>Explore a defensive-security evidence workflow through runnable examples</p>
 <p><strong>Python</strong></p>
@@ -135,3 +135,5 @@ Technologies across my projects, labs, and resume.
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/arfreck)
 
 </div>
+
+<sub>Project previews animate automatically. Repository statistics refresh daily via GitHub Actions. Open any card to explore the project.</sub>
