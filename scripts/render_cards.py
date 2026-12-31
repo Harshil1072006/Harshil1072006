@@ -62,5 +62,8 @@ hero = '''<defs><clipPath id="typing"><rect class="reveal" x="35" y="118" width=
 <text x="35" y="106" font-size="43" font-weight="700">Security through building.</text>
 <g clip-path="url(#typing)"><text x="35" y="149" font-size="22" class="muted">Application security · Defensive labs · DevSecOps</text></g>
 <path class="flow" d="M35 190 H765" stroke="#d5ef68" stroke-width="2"/>
-<text x="35" y="226" font-size="16" class="muted">Explore the code. Run the examples. Inspect the evidence.</text>'''
-(assets / 'portfolio-hero.svg').write_text(shell(hero, height=260))
+<text x="35" y="225" font-size="22" font-weight="700">Every vulnerability has a story—I make sure</text>
+<text x="35" y="256" font-size="22" font-weight="700">attackers don’t write the ending.</text>
+<text x="35" y="297" font-size="16" class="muted">Cybersecurity | Penetration Testing | Full-Stack Development |</text>
+<text x="35" y="322" font-size="16" class="muted">System design | AI Solutions &amp; Automations</text>'''
+(assets / 'portfolio-hero.svg').write_text(shell(hero, height=355))
