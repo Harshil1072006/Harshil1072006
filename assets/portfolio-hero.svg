@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="260" viewBox="0 0 800 260" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="355" viewBox="0 0 800 355" role="img">
 <style>
 text{font-family:Arial,sans-serif;fill:#f5f2e9} .muted{fill:#abbab2} .accent{fill:#d5ef68}
 .cursor{animation:blink 1s steps(2,end) infinite} .reveal{animation:reveal 8s ease-in-out infinite}
@@ -6,11 +6,14 @@ text{font-family:Arial,sans-serif;fill:#f5f2e9} .muted{fill:#abbab2} .accent{fil
 @keyframes blink{50%{opacity:0}} @keyframes reveal{0%,8%{width:0} 48%,88%{width:730px} 100%{width:0}}
 @keyframes pulse{50%{opacity:.35}} @keyframes flow{to{stroke-dashoffset:-88}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important} .reveal{width:730px}}
-</style><rect width="800" height="260" rx="24" fill="#162b22"/>
-<rect x="1" y="1" width="798" height="258" rx="23" fill="none" stroke="#365044"/>
+</style><rect width="800" height="355" rx="24" fill="#162b22"/>
+<rect x="1" y="1" width="798" height="353" rx="23" fill="none" stroke="#365044"/>
 <defs><clipPath id="typing"><rect class="reveal" x="35" y="118" width="730" height="44"/></clipPath></defs>
 <text x="35" y="49" font-size="16" class="accent">HARSHIL PANCHAL / PROJECT PORTFOLIO</text>
 <text x="35" y="106" font-size="43" font-weight="700">Security through building.</text>
 <g clip-path="url(#typing)"><text x="35" y="149" font-size="22" class="muted">Application security · Defensive labs · DevSecOps</text></g>
 <path class="flow" d="M35 190 H765" stroke="#d5ef68" stroke-width="2"/>
-<text x="35" y="226" font-size="16" class="muted">Explore the code. Run the examples. Inspect the evidence.</text></svg>
+<text x="35" y="225" font-size="22" font-weight="700">Every vulnerability has a story—I make sure</text>
+<text x="35" y="256" font-size="22" font-weight="700">attackers don’t write the ending.</text>
+<text x="35" y="297" font-size="16" class="muted">Cybersecurity | Penetration Testing | Full-Stack Development |</text>
+<text x="35" y="322" font-size="16" class="muted">System design | AI Solutions &amp; Automations</text></svg>
