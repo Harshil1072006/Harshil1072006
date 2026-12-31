@@ -46,10 +46,18 @@ I build security labs, developer tools, and web applications with documented exa
 </tr>
 </table>
 
-## Certifications and participation
+## Certifications and training
 
+- [Oracle DevOps Professional](https://catalog-education.oracle.com/pls/certview/sharebadge?id=ACC201227F78042F3F8E25F567058B7EC2603E5513B3B1110203000E6D878BE3)
+- [Oracle Analytics Cloud](https://catalog-education.oracle.com/pls/certview/sharebadge?id=E2EE4E1792F24B4A475F7E134507FE6EF78560326A86970C37AEEAC3222F6F09)
+- [Oracle AI Professional](https://catalog-education.oracle.com/pls/certview/sharebadge?id=A48A02C73F0588DE44EBA95A9712F32390EB33CDB9F5BD77501004926CF786AE)
+- [TryHackMe Cyber Security 101](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-WSZU6JTYV2.pdf)
+- [TryHackMe Pre-Security Path](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-HPMNJ10PUZ.pdf)
+- [Advent of Cyber CTF 2025 & 2026](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-YFICHQKKBY.pdf)
+- [Huntress CTF 2025](https://drive.google.com/file/d/1KJJ1A0fYbpoPfvMLynng1adfgR85__26/view?usp=sharing)
+- [Foundation Course in AI with Cybersecurity - Edunet Foundation](https://drive.google.com/file/d/1IfBd-bKT8Mq4aVobErdJFIadMf0eOcg2/view?usp=sharing)
+- [Junior Penetration Tester — in progress](https://tryhackme.com/p/Arfreck)
 - **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate** — earned August 28, 2025 · valid through August 28, 2027.
-- **Code Unnati Foundation Course** — Edunet Foundation / SAP, 2024–2025. Training in Python programming, data analysis, artificial intelligence, and SAP Conversational AI Chatbot.
 - **Internal Smart India Hackathon 2025** — participation, A. D. Patel Institute of Technology · September 20, 2025.
 
 ## More projects
