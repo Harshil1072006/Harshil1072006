@@ -136,4 +136,4 @@ Technologies across my projects, labs, and resume.
 
 </div>
 
-<sub>Project previews animate automatically. Repository statistics refresh daily via GitHub Actions. Open any card to explore the project.</sub>
+<sub>Open a project to explore its examples, source code, and documented results.</sub>

@@ -15,5 +15,5 @@ text{font-family:Arial,sans-serif;fill:#f5f2e9} .muted{fill:#abbab2} .accent{fil
 <path class="flow" d="M75 226 H720" fill="none" stroke="#9ce6cc" stroke-width="3"/>
 <g fill="#eee9da" stroke="#eee9da"><rect x="55" y="190" width="115" height="72" rx="8"/><rect x="340" y="190" width="115" height="72" rx="8"/><rect x="625" y="190" width="115" height="72" rx="8"/></g>
 <g font-family="Arial" font-size="19" font-weight="700" text-anchor="middle"><text x="112" y="233" style="fill:#162b22">INPUT</text><text x="397" y="233" style="fill:#162b22">REVIEW</text><text x="682" y="233" style="fill:#162b22">EVIDENCE</text></g>
-<text x="35" y="316" font-size="16" class="muted">0 stars / 0 forks / updated 2026-11-25</text>
-<text x="35" y="350" font-size="17" class="accent">OPEN PROJECT ↗</text><text x="765" y="350" text-anchor="end" font-size="13" class="muted">GitHub snapshot / UTC</text></svg>
+<text x="35" y="316" font-size="20" class="muted">See how process activity becomes an incident report.</text>
+<text x="35" y="350" font-size="17" class="accent">OPEN PROJECT ↗</text></svg>

@@ -1,9 +1,5 @@
-"""Render self-contained animated SVG cards from public GitHub metadata."""
-import json
-import os
+"""Render self-contained animated SVG cards with project highlights."""
 from pathlib import Path
-import urllib.request
-import urllib.error
 from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -27,24 +23,16 @@ text{{font-family:Arial,sans-serif;fill:#f5f2e9}} .muted{{fill:#abbab2}} .accent
 <rect x="1" y="1" width="798" height="{height-2}" rx="23" fill="none" stroke="#365044"/>
 {body}</svg>'''
 
-def metadata(repo):
-    request = urllib.request.Request('https://api.github.com/repos/Harshil1072006/' + repo)
-    token = os.environ.get('GH_TOKEN') or os.environ.get('GITHUB_TOKEN')
-    if token:
-        request.add_header('Authorization', 'Bearer ' + token)
-    try:
-        with urllib.request.urlopen(request, timeout=30) as response:
-            return json.load(response)
-    except urllib.error.HTTPError as error:
-        if error.code == 404:
-            return None
-        raise
+HIGHLIGHTS = {
+    'swap-hack': 'Discover a brief. Build a solution. Share the outcome.',
+    'syscallwarden': 'See how process activity becomes an incident report.',
+    'ai-tool-permission-review': 'Explore where tool permissions exceed their scope.',
+    'incident-evidence-chain': 'Find gaps and inconsistent links in evidence metadata.',
+}
 
 assets = ROOT / 'assets'
 assets.mkdir(exist_ok=True)
 for slug, title, summary, stack, color in PROJECTS:
-    data = metadata(slug)
-    stats = f"{data['stargazers_count']} stars / {data['forks_count']} forks / updated {data['pushed_at'][:10]}" if data else 'Explore the live website'
     body = f'''<defs><clipPath id="typing"><rect class="reveal" x="35" y="104" width="730" height="60"/></clipPath></defs>
 <circle class="dot" cx="40" cy="38" r="6" fill="{color}"/><text x="58" y="44" font-size="15" class="muted">PROJECT / {escape(stack)}</text>
 <text x="35" y="93" font-size="34" font-weight="700">{escape(title)}</text>
@@ -52,8 +40,8 @@ for slug, title, summary, stack, color in PROJECTS:
 <path class="flow" d="M75 226 H720" fill="none" stroke="{color}" stroke-width="3"/>
 <g fill="#eee9da" stroke="#eee9da"><rect x="55" y="190" width="115" height="72" rx="8"/><rect x="340" y="190" width="115" height="72" rx="8"/><rect x="625" y="190" width="115" height="72" rx="8"/></g>
 <g font-family="Arial" font-size="19" font-weight="700" text-anchor="middle"><text x="112" y="233" style="fill:#162b22">INPUT</text><text x="397" y="233" style="fill:#162b22">REVIEW</text><text x="682" y="233" style="fill:#162b22">EVIDENCE</text></g>
-<text x="35" y="316" font-size="16" class="muted">{stats}</text>
-<text x="35" y="350" font-size="17" class="accent">OPEN PROJECT ↗</text><text x="765" y="350" text-anchor="end" font-size="13" class="muted">GitHub snapshot / UTC</text>'''
+<text x="35" y="316" font-size="20" class="muted">{escape(HIGHLIGHTS[slug])}</text>
+<text x="35" y="350" font-size="17" class="accent">OPEN PROJECT ↗</text>'''
     if slug == 'swap-hack':
         body = body.replace('INPUT</text>', 'BRIEF</text>').replace('REVIEW</text>', 'BUILD</text>').replace('EVIDENCE</text>', 'SHARE</text>')
     (assets / (slug + '-animated.svg')).write_text(shell(body, color))
